@@ -44,3 +44,4 @@ Copy 'cheat-menu' folder & 'Cheat Menu.lua',
 
 and paste them inside 'moonloader' directory 
 
+Now try that in game.
