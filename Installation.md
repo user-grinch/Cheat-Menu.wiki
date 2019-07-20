@@ -1,47 +1,32 @@
 # Installation
 
-### Install Moonloader
-Download [Moonloader](https://gtaforums.com/topic/890987-moonloader/) from [here](http://blast.hk/moonloader/download.php).Then open up the installer.(Provide admin rights if needed)
+### 1. Install Moonloader
+***
 
-![Moonloader Installer - choosing components](https://i.ibb.co/WBwLH9g/image.png)
+Download [Moonloader](https://gtaforums.com/topic/890987-moonloader/) from [here](https://blast.hk/moonloader/files/moonloader-027.0-preview2.zip).Then extact all these files to your game folder(Replace if necessary)
 
-Select these necessary components & click on next.
-
-![Moonloader Installer - choosing installation location](https://i.ibb.co/hfZft8C/image.png)
-
-Now select your installation location(the location where your game is installed). Then click on next & finish the installation. (A internet connection might to required)
-
-![Moonloader Installer - finishing installation](https://i.ibb.co/Wsv5vnR/image.png)
-
-Now click on finish to finish the installation.
+![Moonloader Achieve](https://i.ibb.co/PhmYZ0w/image.png)
 
 
-### Install Dear Imgui
+### 2. Install Cheat Menu
+***
 
-Download [Dear Imgui](https://blast.hk/threads/19292/) from [here](https://blast.hk/moonloader/files/misc/moon-imgui-1.1.5.zip). 
- 
-![Dear Imgui - Copy](https://i.ibb.co/1QzXC2t/image.png)
 
-Copy 'moonloader' directory,
-
-![Dear Imgui - Paste](https://i.ibb.co/W3tWmPc/image.png)
-
-and paste it inside your game directory.
-
-### Install Cheat Menu
-
-Download [Cheat Menu](https://gtaforums.com/topic/930023-mooncheat-menu/?tab=comments#comment-1070769753) form [here](https://github.com/inanahammad/Cheat-Menu)
+Download [Cheat Menu](https://forum.mixmods.com.br/f5-scripts-codigos/t1777-lua-cheat-menu) form [here](https://github.com/inanahammad/Cheat-Menu)
 
 ![Cheat Menu Download](https://i.ibb.co/3F66CQ3/image.png)
 
-Open up this file.
+Open up that achieve file and extract these two into moonloader folder(Replace if necessary)
 
-![Cheat Menu Copy](https://i.ibb.co/2849Zv5/image.png)
+![Cheat Menu Copy](https://i.ibb.co/m6CkTPk/image.png)
 
-Copy 'cheat-menu' folder & 'Cheat Menu.lua',
+### 3. Install Dependencies
+***
 
-![Cheat Menu Paste](https://i.ibb.co/5rW6MzQ/image.png)
+Open your game while being connected to the internet. After the loading screen, a popup should appear (if the game gets stuck press (Win + D) to get back to the desktop)
 
-and paste them inside 'moonloader' directory 
+A popup like this would appear, click on 'Yes'.Moonloader would download required dependencies & your game would start.
 
-Now try that in game.
+![Popup](https://i.ibb.co/rwhcdDf/image.png)
+
+Enjoy!
