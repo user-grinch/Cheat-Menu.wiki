@@ -20,6 +20,7 @@ Open up that achieve file and extract these two into moonloader folder(Replace i
 
 ![Cheat Menu Copy](https://i.ibb.co/m6CkTPk/image.png)
 
+<!---
 ### 3. Install Dependencies
 ***
 
@@ -29,4 +30,6 @@ A popup like this would appear, click on 'Yes'.Moonloader would download require
 
 ![Popup](https://i.ibb.co/rwhcdDf/image.png)
 
+I use standard HTML tags, like
+-->
 Enjoy!
