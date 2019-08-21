@@ -1,7 +1,5 @@
 # Installation
 
-A video is also available [here](https://www.youtube.com/watch?v=XF1bhn74s2M)
-
 ### 1. Install Moonloader
 ***
 
