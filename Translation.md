@@ -1,1 +1,1 @@
-Cheat-Menu can be translated to any language from v1.7 and onwards. Check 'moonloader/lib/languages' for some examples.
+(Not available yet)
